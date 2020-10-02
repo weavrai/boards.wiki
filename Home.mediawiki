@@ -1,0 +1,350 @@
+Welcome to the boards wiki!
+
+  <div>
+        <table style="max-width:600px;  padding: 0 20px; background-color:#fff; box-shadow: 0px 0px 14px rgba(0, 0, 0, 0.12);" summary="" width="100%" cellspacing="0" cellpadding="0" border="0" align="center">
+            <tbody>
+            
+    <tr>
+        <td style="text-align:center" valign="top" align="center">
+            <table width="100%" cellspacing="0" cellpadding="0" border="0">
+                <tbody>
+                    <tr>
+                        <td style="padding:20px 0px;" valign="top">
+                            <div style="background-image: url();width: 130px;height: 50px;border-radius: 3px;background-position: center;background-repeat: no-repeat;background-size: cover;"></div>
+                        </td>
+                        <td style="text-align: right;">
+                            <div style="display: flex; float:right;">
+                                <div style="margin-top: 5px;">
+                                    <strong><a href="https://weavrboards.com/avi" target="_blank">Avinash Harsh</a></strong>
+                                    <div><a href="https://weavrboards.com/avi" target="_blank">82 Boards</a> | <a href="https://weavrboards.com/avi/users/followers" target="_blank">38 Followers</a></div>
+                                </div>
+                                <div>
+                                    <img style="width:50px;height:50px;margin-left: 10px;border-radius:50%"src="https://weavr-boards-upload-images.s3.us-west-2.amazonaws.com/4876223f-9b23-4a12-a6ef-d72ba58ae158.png" alt="Avatar"/>
+                                </div>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </td>
+    </tr>
+
+    <tr>
+        <td style="text-align:center" valign="top" align="center">
+            <table width="100%" cellspacing="0" cellpadding="0" border="0">
+                <tbody>
+                    <tr>
+                        <td style="padding:20px 0px 20px 0px;text-align:center" valign="top" align="center">
+                            <div style="padding:8px 10px;max-width:540px;margin:0 auto 15px auto">
+                                <div style="padding:15px;color:#666666;font-size:15px;line-height:1.3;text-align:left;border-width:1px;border-style:solid;border-color:#e5e5e5;border-radius:3px;border-top-width:1px!important;padding:0px 0px 20px 0px;border-radius:0;border-top:0;border-left:0;border-right:0;border-bottom:0;padding-bottom:0">
+                                    <div>
+                                        <div style="padding:0 0 0px 0">
+                                            <table width="100%" cellspacing="0" cellpadding="0" border="0">
+                                                <tbody>
+                                                    <tr>
+                                                        <td style="background-size:cover;background-position:center center;border-radius:3px"
+                                                            valign="top" bgcolor="#7bebb5"
+                                                            background="https://zdnet3.cbsistatic.com/hub/i/r/2019/10/10/4b8e7967-4515-44b6-9462-9332cc004e88/thumbnail/770x578/48b210a3b321335cd1ac2633aaae4329/national-gallery-of-art-cropped-washington-dc-july-2016-photo-by-joe-mckendrick.jpg">
+                                                            <div style="height:190px;max-height:190px"></div>
+                                                        </td>
+                                                    </tr>
+                                                </tbody>
+                                            </table>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </td>
+    </tr>
+
+  <tr>
+    <td style="text-align:center" valign="top" align="center">
+        <table width="100%" cellspacing="0" cellpadding="0" border="0">
+            <tbody>
+                <tr>
+                    <td style="padding:20px 0px;" valign="top" align="center">
+                        <div style="padding:8px 10px;max-width:540px;margin:0 auto 15px auto">
+                            <div
+                                style="padding:15px;color:#666666;font-size:15px;line-height:1.3;text-align:left;border-width:1px;border-style:solid;border-color:#e5e5e5;border-radius:3px;border-top-width:1px!important;padding:0px 0px 20px 0px;border-radius:0;border-top:0;border-left:0;border-right:0;border-bottom:0;padding-bottom:0">
+                                  <div align="center" style="padding:0 0 6px 0;font-size:23px;font-weight:bold;line-height:1.2;white-space:normal;word-wrap:break-word;word-break:break-all;word-break:break-word">
+                                      <a href="https://weavrboards.com/avi/board/communities--continuous-intelligence---engagement" style="color:black;text-decoration:none" target="_blank">Communities, Continuous Intelligence & Engagement</a>
+                                  </div>
+                                  <div align="center" style="color:#999999">Resources, Articles and Use cases of Continuous Intelligence</div>
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </td>
+  </tr>
+  
+        <tr>
+          <td style="text-align:center" valign="top" align="center">
+              <table width="100%" cellspacing="0" cellpadding="0" border="0">
+                  <tbody>
+                      <tr>
+                          <td style="padding:10px 0;text-align:center" valign="top" align="center">
+                              <div
+                                  style="padding:10px 10px;color:#666666;font-size:15px;line-height:1.3;text-align:center;background-color:white;border-color:#e5e5e5;border-radius:3px;border-top-width:1px!important;max-width:540px;margin:0 auto">
+                                  <table width="100%" cellspacing="0" cellpadding="0" border="0">
+                                      <tbody>
+                                          <tr>
+                                              <td style="text-align:left" width="90" valign="top" align="center">
+                                                  <div style="padding:0 20px 0 0">
+                                                      <table width="100%" cellspacing="0" cellpadding="0"
+                                                          border="0">
+                                                          <tbody>
+                                                              <tr>
+                                                                  <td>
+                                                                    <div style="background-image: url(https://i1.wp.com/a16z.com/wp-content/uploads/2020/08/communitycontributorsschwag-K-26-Chim-0837-L131115.jpg?fit=1280%2C853&ssl=1);width: 130px;height: 100px;border-radius: 3px;background-position: center;background-repeat: no-repeat;background-size: cover;"></div>
+                                                                  </td>
+                                                              </tr>
+                                                          </tbody>
+                                                      </table>
+                                                  </div>
+                                              </td>
+                                              <td style="text-align:left" valign="top" align="center">
+                                                  <div style="font-size:16px;font-weight:bold;line-height:1.2;white-space:normal;word-wrap:break-word;word-break:break-all;word-break:break-word;max-height: 40px;overflow: auto;">
+                                                        <a href="https://a16z.com/2020/08/30/community-developer-relations-measurement-leadership-alignment-best-practices-success/" style="color:black;text-decoration:none;font-size: 14px;" target="_blank">a16z Podcast: Measuring & Managing Community Orgs, Developer Relations and Beyond - Andreessen Horowitz</a>
+                                                  </div>
+                                                  <div style="margin:0;padding:2px 0 5px 0;font-size: 15px;">
+                                                    <a style="font-style: italic;font-size: 14px;font-weight: 600;">Andreessen Horowitz</a>
+                                                  </div>
+                                                  <div style="margin:0;padding:0 0 10px 0;color:#999999; word-break: break-word;max-height: 75px;overflow: auto;font-size: 13px;">
+                                                      Okay, so we know community is important — whether for developer relations for your platform or just other types of communities — but how do we measure the success of community initiatives and even artifacts (like events or schwag), given …
+                                                  </div>
+                                              </td>
+                                          </tr>
+                                      </tbody>
+                                  </table>
+                              </div>
+                          </td>
+                      </tr>
+                  </tbody>
+              </table>
+          </td>
+      </tr>
+    
+        <tr>
+          <td style="text-align:center" valign="top" align="center">
+              <table width="100%" cellspacing="0" cellpadding="0" border="0">
+                  <tbody>
+                      <tr>
+                          <td style="padding:10px 0;text-align:center" valign="top" align="center">
+                              <div
+                                  style="padding:10px 10px;color:#666666;font-size:15px;line-height:1.3;text-align:center;background-color:white;border-color:#e5e5e5;border-radius:3px;border-top-width:1px!important;max-width:540px;margin:0 auto">
+                                  <table width="100%" cellspacing="0" cellpadding="0" border="0">
+                                      <tbody>
+                                          <tr>
+                                              <td style="text-align:left" width="90" valign="top" align="center">
+                                                  <div style="padding:0 20px 0 0">
+                                                      <table width="100%" cellspacing="0" cellpadding="0"
+                                                          border="0">
+                                                          <tbody>
+                                                              <tr>
+                                                                  <td>
+                                                                    <div style="background-image: url(https://emtemp.gcom.cloud/ngw/commonassets/images/build-graphics/corporate-homepage/conference-promotion/conference-images-apac.jpg);width: 130px;height: 100px;border-radius: 3px;background-position: center;background-repeat: no-repeat;background-size: cover;"></div>
+                                                                  </td>
+                                                              </tr>
+                                                          </tbody>
+                                                      </table>
+                                                  </div>
+                                              </td>
+                                              <td style="text-align:left" valign="top" align="center">
+                                                  <div style="font-size:16px;font-weight:bold;line-height:1.2;white-space:normal;word-wrap:break-word;word-break:break-all;word-break:break-word;max-height: 40px;overflow: auto;">
+                                                        <a href="https://www.gartner.com/en/conferences/apac/data-analytics-india/gartner-insights/rn-top-10-data-analytics-trends/continuous-intelligence" style="color:black;text-decoration:none;font-size: 14px;" target="_blank">Continuous Intelligence - Gartner Data & Analytics Summit 2020</a>
+                                                  </div>
+                                                  <div style="margin:0;padding:2px 0 5px 0;font-size: 15px;">
+                                                    <a style="font-style: italic;font-size: 14px;font-weight: 600;">Gartner</a>
+                                                  </div>
+                                                  <div style="margin:0;padding:0 0 10px 0;color:#999999; word-break: break-word;max-height: 75px;overflow: auto;font-size: 13px;">
+                                                      The 2020 Gartner Data & Analytics Summit in Mumbai, India covers topics on customer analytics, iot, machine learning, advanced data analytics, data driven culture & more.
+                                                  </div>
+                                              </td>
+                                          </tr>
+                                      </tbody>
+                                  </table>
+                              </div>
+                          </td>
+                      </tr>
+                  </tbody>
+              </table>
+          </td>
+      </tr>
+    
+        <tr>
+          <td style="text-align:center" valign="top" align="center">
+              <table width="100%" cellspacing="0" cellpadding="0" border="0">
+                  <tbody>
+                      <tr>
+                          <td style="padding:10px 0;text-align:center" valign="top" align="center">
+                              <div
+                                  style="padding:10px 10px;color:#666666;font-size:15px;line-height:1.3;text-align:center;background-color:white;border-color:#e5e5e5;border-radius:3px;border-top-width:1px!important;max-width:540px;margin:0 auto">
+                                  <table width="100%" cellspacing="0" cellpadding="0" border="0">
+                                      <tbody>
+                                          <tr>
+                                              <td style="text-align:left" width="90" valign="top" align="center">
+                                                  <div style="padding:0 20px 0 0">
+                                                      <table width="100%" cellspacing="0" cellpadding="0"
+                                                          border="0">
+                                                          <tbody>
+                                                              <tr>
+                                                                  <td>
+                                                                    <div style="background-image: url(https://weavr-boards-upload-images.s3.us-west-2.amazonaws.com/c61f779c-c120-41f1-a7f7-20db1178c1b4.jpeg);width: 130px;height: 100px;border-radius: 3px;background-position: center;background-repeat: no-repeat;background-size: cover;"></div>
+                                                                  </td>
+                                                              </tr>
+                                                          </tbody>
+                                                      </table>
+                                                  </div>
+                                              </td>
+                                              <td style="text-align:left" valign="top" align="center">
+                                                  <div style="font-size:16px;font-weight:bold;line-height:1.2;white-space:normal;word-wrap:break-word;word-break:break-all;word-break:break-word;max-height: 40px;overflow: auto;">
+                                                        <a href="https://medium.com/memory-leak/community-is-the-new-moat-d1678fce7449#:~:text=We%20look%20for%20economic%20moats,of%20having%20a%20common%20bond." style="color:black;text-decoration:none;font-size: 14px;" target="_blank">Community is the New Moat!</a>
+                                                  </div>
+                                                  <div style="margin:0;padding:2px 0 5px 0;font-size: 15px;">
+                                                    <a style="font-style: italic;font-size: 14px;font-weight: 600;">Medium</a>
+                                                  </div>
+                                                  <div style="margin:0;padding:0 0 10px 0;color:#999999; word-break: break-word;max-height: 75px;overflow: auto;font-size: 13px;">
+                                                      An economic moat is a business’s ability to maintain its competitive advantage over alternatives. We’ve previously discussed economic…
+                                                  </div>
+                                              </td>
+                                          </tr>
+                                      </tbody>
+                                  </table>
+                              </div>
+                          </td>
+                      </tr>
+                  </tbody>
+              </table>
+          </td>
+      </tr>
+    
+        <tr>
+          <td style="text-align:center" valign="top" align="center">
+              <table width="100%" cellspacing="0" cellpadding="0" border="0">
+                  <tbody>
+                      <tr>
+                          <td style="padding:10px 0;text-align:center" valign="top" align="center">
+                              <div
+                                  style="padding:10px 10px;color:#666666;font-size:15px;line-height:1.3;text-align:center;background-color:white;border-color:#e5e5e5;border-radius:3px;border-top-width:1px!important;max-width:540px;margin:0 auto">
+                                  <table width="100%" cellspacing="0" cellpadding="0" border="0">
+                                      <tbody>
+                                          <tr>
+                                              <td style="text-align:left" width="90" valign="top" align="center">
+                                                  <div style="padding:0 20px 0 0">
+                                                      <table width="100%" cellspacing="0" cellpadding="0"
+                                                          border="0">
+                                                          <tbody>
+                                                              <tr>
+                                                                  <td>
+                                                                    <div style="background-image: url(https://weavr-boards-upload-images.s3.us-west-2.amazonaws.com/22fd82fa-3c01-4b41-afda-1bff80513a19.png);width: 130px;height: 100px;border-radius: 3px;background-position: center;background-repeat: no-repeat;background-size: cover;"></div>
+                                                                  </td>
+                                                              </tr>
+                                                          </tbody>
+                                                      </table>
+                                                  </div>
+                                              </td>
+                                              <td style="text-align:left" valign="top" align="center">
+                                                  <div style="font-size:16px;font-weight:bold;line-height:1.2;white-space:normal;word-wrap:break-word;word-break:break-all;word-break:break-word;max-height: 40px;overflow: auto;">
+                                                        <a href="https://www.ibm.com/downloads/cas/KG0AZ8MM" style="color:black;text-decoration:none;font-size: 14px;" target="_blank">IBM Successful Continuous Intelligence ebook web</a>
+                                                  </div>
+                                                  <div style="margin:0;padding:2px 0 5px 0;font-size: 15px;">
+                                                    <a style="font-style: italic;font-size: 14px;font-weight: 600;">Adobe PDF library 15.00</a>
+                                                  </div>
+                                                  <div style="margin:0;padding:0 0 10px 0;color:#999999; word-break: break-word;max-height: 75px;overflow: auto;font-size: 13px;">
+                                                      
+                                                  </div>
+                                              </td>
+                                          </tr>
+                                      </tbody>
+                                  </table>
+                              </div>
+                          </td>
+                      </tr>
+                  </tbody>
+              </table>
+          </td>
+      </tr>
+    
+        <tr>
+          <td style="text-align:center" valign="top" align="center">
+              <table width="100%" cellspacing="0" cellpadding="0" border="0">
+                  <tbody>
+                      <tr>
+                          <td style="padding:10px 0;text-align:center" valign="top" align="center">
+                              <div
+                                  style="padding:10px 10px;color:#666666;font-size:15px;line-height:1.3;text-align:center;background-color:white;border-color:#e5e5e5;border-radius:3px;border-top-width:1px!important;max-width:540px;margin:0 auto">
+                                  <table width="100%" cellspacing="0" cellpadding="0" border="0">
+                                      <tbody>
+                                          <tr>
+                                              <td style="text-align:left" width="90" valign="top" align="center">
+                                                  <div style="padding:0 20px 0 0">
+                                                      <table width="100%" cellspacing="0" cellpadding="0"
+                                                          border="0">
+                                                          <tbody>
+                                                              <tr>
+                                                                  <td>
+                                                                    <div style="background-image: url(https://zdnet3.cbsistatic.com/hub/i/r/2019/10/10/4b8e7967-4515-44b6-9462-9332cc004e88/thumbnail/770x578/48b210a3b321335cd1ac2633aaae4329/national-gallery-of-art-cropped-washington-dc-july-2016-photo-by-joe-mckendrick.jpg);width: 130px;height: 100px;border-radius: 3px;background-position: center;background-repeat: no-repeat;background-size: cover;"></div>
+                                                                  </td>
+                                                              </tr>
+                                                          </tbody>
+                                                      </table>
+                                                  </div>
+                                              </td>
+                                              <td style="text-align:left" valign="top" align="center">
+                                                  <div style="font-size:16px;font-weight:bold;line-height:1.2;white-space:normal;word-wrap:break-word;word-break:break-all;word-break:break-word;max-height: 40px;overflow: auto;">
+                                                        <a href="https://www.zdnet.com/article/clear-the-path-to-continuous-intelligence-with-machine-learning-consultancy-urges/" style="color:black;text-decoration:none;font-size: 14px;" target="_blank">Clear the path to continuous intelligence with machine learning, consultancy urges | ZDNet</a>
+                                                  </div>
+                                                  <div style="margin:0;padding:2px 0 5px 0;font-size: 15px;">
+                                                    <a style="font-style: italic;font-size: 14px;font-weight: 600;">ZDNet</a>
+                                                  </div>
+                                                  <div style="margin:0;padding:0 0 10px 0;color:#999999; word-break: break-word;max-height: 75px;overflow: auto;font-size: 13px;">
+                                                      Continuous Delivery for Machine Learning, or CD4ML, promotes 'a cross-functional team produces machine learning applications in small and safe increments.'
+                                                  </div>
+                                              </td>
+                                          </tr>
+                                      </tbody>
+                                  </table>
+                              </div>
+                          </td>
+                      </tr>
+                  </tbody>
+              </table>
+          </td>
+      </tr>
+    
+        <tr>
+            <td style="text-align:center" valign="top" align="center">
+                <table width="100%" cellspacing="0" cellpadding="0" border="0">
+                    <tbody>
+                        <tr>
+                            <td style="padding:0px 30px 20px;text-align:center" valign="top" align="center">
+                                <p style="font-size:13px;color:black;margin-bottom:50px"></p>
+                                <p>
+                                    
+                                    
+                                    
+                                </p>
+                                <p style="max-width:280px;margin:0 auto;font-size:12px;line-height:1.45;color:#b3b3b3">
+                                    <a href="https://u7363927.ct.sendgrid.net/ls/click?upn=y0nhJ1mw8SICYT3xDSYP1Uy2L1mntmInSoRdeVDpCQg-3DwKEM_6tIZSDw4z-2Fat6usUG7YzRVkIffY9-2BZoHzFGSgWig9qO2xvQAxVMSn0Yf-2FGimiRp4LGpXOoYkumeKJX-2FYoPoT-2BSDb3a-2BcQYNApp-2BIppPPxBxARZiwIZghmm-2Fl-2BrJojb1b9qKDnPP267sovNeJL8v-2B9kA2rc0-2BhHDpzrDTfZX6e5TWMVFQNcaGw6iRW1BCqUyLjjjS0z6DZGPt7foBQwEccbQmvXrNHfkfRt-2FfZ4bKDIooxRpSQu8jxnB-2Bd8F30KbdoUnayN5TC0gUgiJ85LPZ74p6gVdMXfxVlB0vs1oIlEGOCgjoDOS5f9kAXMs1AL1B77neH41Vd3JG1Pkd3faHEWc41FXamneabhBrMh0FftncnAi4y8j9jKLIiA-2BGTcSY3DVJiKnT2iTJYPwscQO6IS0wCOo5C441fF0RuXBWCGm2Hmo0AaVCj-2Fod072-2BxvIaDv2dni57Rz5S1gmqQzF07b807sPV77kXctvjJOyc5lPLbZM6HHe1M-2Fc4hku16v4-2FII5gdSZxVcBpZZxRonBXHvPpa70-2BpfXFJxV0XhOWrm8-3D"
+                                        style="color:#b3b3b3;text-decoration:underline" target="_blank"
+                                        data-saferedirecturl="https://www.google.com/url?q=https://u7363927.ct.sendgrid.net/ls/click?upn%3Dy0nhJ1mw8SICYT3xDSYP1Uy2L1mntmInSoRdeVDpCQg-3DwKEM_6tIZSDw4z-2Fat6usUG7YzRVkIffY9-2BZoHzFGSgWig9qO2xvQAxVMSn0Yf-2FGimiRp4LGpXOoYkumeKJX-2FYoPoT-2BSDb3a-2BcQYNApp-2BIppPPxBxARZiwIZghmm-2Fl-2BrJojb1b9qKDnPP267sovNeJL8v-2B9kA2rc0-2BhHDpzrDTfZX6e5TWMVFQNcaGw6iRW1BCqUyLjjjS0z6DZGPt7foBQwEccbQmvXrNHfkfRt-2FfZ4bKDIooxRpSQu8jxnB-2Bd8F30KbdoUnayN5TC0gUgiJ85LPZ74p6gVdMXfxVlB0vs1oIlEGOCgjoDOS5f9kAXMs1AL1B77neH41Vd3JG1Pkd3faHEWc41FXamneabhBrMh0FftncnAi4y8j9jKLIiA-2BGTcSY3DVJiKnT2iTJYPwscQO6IS0wCOo5C441fF0RuXBWCGm2Hmo0AaVCj-2Fod072-2BxvIaDv2dni57Rz5S1gmqQzF07b807sPV77kXctvjJOyc5lPLbZM6HHe1M-2Fc4hku16v4-2FII5gdSZxVcBpZZxRonBXHvPpa70-2BpfXFJxV0XhOWrm8-3D&amp;source=gmail&amp;ust=1594409589459000&amp;usg=AFQjCNFZRtrBDBmPUWjO1Jqy9AvBhMJV-g">Powered
+                                        by Weavr</a>
+                                </p>
+                                <br>
+                                <a href="https://weavr.ai/"><img style="width:100px;" src="https://s3-us-west-2.amazonaws.com/weavr-web-assets/email-templates/Weavr_Logo.png" alt="weavr"></a>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </td>
+        </tr>
+    
+            </tbody>
+        </table>
+  </div>
